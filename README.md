@@ -1,0 +1,1 @@
+Analizando mi primer programa de 10 calificaciones, encontre que el usuario podia escribir texto y el programa iba a fallar, por lo cual, se hizo una correccion y validamos que unicamente el usuario ingrese numeros del rango 1-100.
